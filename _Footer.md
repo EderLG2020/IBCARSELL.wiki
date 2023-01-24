@@ -32,6 +32,10 @@ luego deberas de copiar todos los caracteres exepto el comando y enviarselo al d
 ```
 ![Llave publica](https://i.ibb.co/NW6165h/image.png)
 
+Ahora solo deberás de añadir la llave primaria a tu servidor.
+```bash
+  ssh-add ~/.ssh/id_rsa
+```
 
 Ahora ve a una carpeta donde desarrollaras el proyecto e inicia el control de versiones
 ```bash
